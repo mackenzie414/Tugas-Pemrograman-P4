@@ -1,0 +1,210 @@
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #21243D;
+  background: linear-gradient(180deg, #fff 0%, #f9fafc 100%);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* === UTILITAS === */
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #00A8CC;
+  transition: color 0.3s ease;
+}
+
+/* === NAVBAR === */
+.navbar {
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  z-index: 10;
+}
+
+.nav-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 24px;
+  color: #1f1f1f;
+  font-weight: 500;
+  font-size: 1.05em;
+  letter-spacing: 0.3px;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #FF6464;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.current::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #FF6464;
+}
+
+/* === HERO TITLE === */
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #21243D;
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #FF6464, #00A8CC);
+  display: block;
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+/* === CONTACT CONTENT === */
+.contact-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+  color: #374151;
+}
+
+.contact-content p {
+  font-size: 17px;
+  margin-bottom: 60px;
+  color: #4b5563;
+}
+
+/* === CONTACT INFO === */
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+.contact-item {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+}
+
+.contact-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 168, 204, 0.2);
+}
+
+.contact-item i {
+  font-size: 26px;
+  color: #FF6464;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #FF6464, #FF7B7B);
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-item span {
+  display: block;
+  color: #21243D;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  padding: 60px 20px 40px;
+  margin-top: 100px;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f3 100%);
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-links {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.social-links a {
+  font-size: 1.8em;
+  color: #21243D;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #00A8CC;
+  transform: scale(1.15);
+}
+
+footer p {
+  font-size: 0.95em;
+  color: #4b5563;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .nav-container {
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.95em;
+    margin: 0 12px;
+  }
+
+  h1 {
+    font-size: 36px;
+    margin-top: 60px;
+  }
+
+  .contact-content p {
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+}
